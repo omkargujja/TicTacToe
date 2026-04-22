@@ -45,4 +45,3 @@ Render sets `PORT` automatically; no extra env vars are required for this setup.
 | `main.py` | FastAPI app, WebSocket game logic, serves `frontend/dist` in production |
 | `frontend/` | Vite + React client |
 | `Dockerfile` | Builds the SPA, runs Uvicorn |
-| `build.sh` | Native Render build (Python + npm) if you deploy without Docker |
